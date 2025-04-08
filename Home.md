@@ -2,8 +2,8 @@ Welcome to the Impillagers wiki!
 
 # Mod Pages
 
-Modrinth
+Modrinth\
 https://modrinth.com/mod/impillagers
 
-Curseforge
+Curseforge\
 https://www.curseforge.com/minecraft/mc-mods/impillagers
